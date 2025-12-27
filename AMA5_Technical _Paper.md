@@ -2,7 +2,7 @@
 
 1. What are migration files in django?
 2. What is client server architecture?
-3. What is objhect models in django?
+3. What is object models in django?
 4. Why do we use template used for in djnago?
 5. What is urls.py in django?
 6. What is models.CASCADE in django?
@@ -30,7 +30,7 @@ Browser (client) → requests a website
 
 Django server → sends HTML page
 
-## 3. What is objhect models in django?
+## 3. What is object models in django?
 
 Models are Python classes that represent database tables.
 
